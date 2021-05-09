@@ -11,11 +11,11 @@ Program Studying: Bachelor in Computer Science<br>
 
 The template that we found is: https://www.free-css.com/free-css-templates/page249/yamifood
 
-[[https://github.com/Simon6911/Distinction/blob/main/Capture.PNG]]<br>
-<center> Figure 1</center><br>
+[[https://github.com/Simon6911/Distinction/blob/main/Minutes.PNG| height = 300px]]<br>
 The above shows is our Team 7 Group Minutes Meeting.
 
-[[https://github.com/Simon6911/Distinction/blob/main/Project%20Vision1.PNG]]
+## <u>Project Vision</u><br>
+[[https://github.com/Simon6911/Distinction/blob/main/Project%20Vision1.PNG| height = 300px]]
 
 [[https://github.com/Simon6911/Distinction/blob/main/ProjectVision2.PNG]]
 
