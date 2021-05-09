@@ -19,7 +19,7 @@ The above shows is our Team 7 Group Minutes Meeting.
 
 [[https://github.com/Simon6911/Distinction/blob/main/ProjectVision2.PNG]]
 
-
+[[https://github.com/Simon6911/Distinction/blob/main/ProjectVision3.PNG]]
 
 [[https://github.com/Simon6911/Distinction/blob/main/ProjectVision4.PNG]]
 
