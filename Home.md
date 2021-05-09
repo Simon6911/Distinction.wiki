@@ -9,6 +9,11 @@ Welcome to Distinction Task!
 Student ID: 102765738<br>
 Program Studying: Bachelor in Computer Science<br>
 
+### 2. Clarence Yii Zhu Hao  
+[[/images/picture.png| height=60px]]  
+Student ID: 102765877  
+Program Studying: Bachelor of Computer Science
+
 The template that we found is: https://www.free-css.com/free-css-templates/page249/yamifood
 
 [[https://github.com/Simon6911/Distinction/blob/main/Minutes.PNG| height = 300px]]<br>
