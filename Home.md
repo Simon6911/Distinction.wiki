@@ -5,7 +5,11 @@ Welcome to Distinction Task!
 * Clarence Yii Zhu Hao
 
 ### 1. Simon Wong Kiung Fu
-[[https://github.com/Simon6911/Distinction/blob/main/Simon.jpg| height = 60px]]
-Student ID: 102765738
-Program Studying: Bachelor in Computer Science
+[[https://github.com/Simon6911/Distinction/blob/main/Simon.jpg| height = 60px]]<br>
+Student ID: 102765738<br>
+Program Studying: Bachelor in Computer Science<br>
+
+The template that we found is: https://www.free-css.com/free-css-templates/page249/yamifood
+
+
 
