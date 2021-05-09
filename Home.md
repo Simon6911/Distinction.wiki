@@ -15,6 +15,8 @@ The template that we found is: https://www.free-css.com/free-css-templates/page2
 
 The above shows is our Team 7 Group Minutes Meeting.
 
+[[https://github.com/Simon6911/Distinction/blob/main/Project%20Vision1.PNG]]
+
 
 
 
