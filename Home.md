@@ -11,5 +11,11 @@ Program Studying: Bachelor in Computer Science<br>
 
 The template that we found is: https://www.free-css.com/free-css-templates/page249/yamifood
 
+[[https://github.com/Simon6911/Distinction/blob/main/Capture.PNG]]<br>
+
+The above shows is our Team 7 Group Minutes Meeting.
+
+
+
 
 
